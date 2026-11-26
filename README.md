@@ -30,7 +30,7 @@ python aes_lab.py decrypt -i secret.enc -o secret.dec.txt # verifies tag first
 python aes_lab.py demo    -d evidence                     # ECB vs GCM bitmap + text
 python aes_lab.py tamper  -d evidence                     # bit-flip / truncation tests
 python -m unittest -v                                     # unit tests
-python report/generate_report.py --name "Your Name" --roll "ID" --repo "<repo url>"
+
 ```
 
 ## Layout
@@ -39,7 +39,7 @@ python report/generate_report.py --name "Your Name" --roll "ID" --repo "<repo ur
 | `aes_lab.py` | implementation + CLI |
 | `test_aes_lab.py` | unit tests |
 | `evidence/` | generated images and program output used in the report |
-| `report/` | PDF lab report and its generator |
+
 | `.gitignore` | excludes `.env`, `*.key`, `*.pem` |
 
 ## Security notes
